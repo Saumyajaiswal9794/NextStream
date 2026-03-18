@@ -1,0 +1,11 @@
+{
+  "chat.tools.urls.autoApprove": [
+    "https://*",
+    "http://*"
+  ],
+  "chat.tools.terminal.enableAutoApprove": true,
+  "chat.tools.terminal.autoApprove": [
+    "Invoke-WebRequest",
+    "curl"
+  ]
+}
